@@ -6,22 +6,6 @@ An end-to-end sales analytics project that extracts and joins operational tables
 
 ---
 
-## 7-Day Build Schedule
-
-See [PROJECT_SCHEDULE.md](PROJECT_SCHEDULE.md) for full daily deliverables and status:
-
-| Day | Date | Milestone | Status |
-| :--- | :--- | :--- | :--- |
-| Day 1 | 2026-12-16 | Project setup, 7-day schedule, MySQL 3-table schema & raw dataset generator | Done |
-| Day 2 | 2026-12-17 | SQL extraction & multi-table `JOIN` pipeline (`sales` + `product` + `customer`) | Pending |
-| Day 3 | 2026-12-18 | Pandas cleaning (missing values, duplicates, inconsistent formats) & tests | Pending |
-| Day 4 | 2026-12-19 | Revenue, regional, category & monthly trend EDA + business insights | Pending |
-| Day 5 | 2026-12-20 | Power BI star-schema model, DAX measures & formal metric definitions | Pending |
-| Day 6 | 2026-12-21 | Interactive Power BI & HTML dashboard build with slicers | Pending |
-| Day 7 | 2026-12-22 | End-to-end pipeline orchestration, full QA & final portfolio polish | Pending |
-
----
-
 ## Current Repository Structure
 
 ```text
@@ -44,7 +28,7 @@ Sales_analysis/
 
 ---
 
-## Day 1 Quick Start
+ Quick Start
 
 ```bash
 pip install -r requirements.txt
