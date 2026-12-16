@@ -1,0 +1,35 @@
+product_id,product_name,category,sub_category,unit_price_raw,unit_cost_raw,supplier
+PROD-001,"Apex Pro Laptop 15""",Technology,laptops,1299.00, 935.3 ,Apex Systems
+PROD-002,"Apex Ultrabook Air 13""",Technology,Laptops,999.00,739.26,Apex Systems
+PROD-003,"Quantum 27"" 4K Monitor",Technology,Monitors,$449.00,309.81,Quantum Display
+PROD-004,"Quantum Curved 34"" Monitor",Technology,Monitors,679.00,475.30,Quantum Display
+PROD-005,Nova Wireless Mechanical Keyboard,  TECHNOLOGY ,Accessories  ,129.00,74.82,Nova Peripherals
+PROD-006,Nova Precision Ergonomic Mouse,Technology  ,Accessories,USD 79.00,$43.45,Nova Peripherals
+PROD-007,Pulse Noise-Canceling Headset,technology,Audio,249.00,154.38,Pulse Acoustics
+PROD-008,Pulse Conference Speakerphone,Technology,Audio,189.00, 121.0 ,Pulse Acoustics
+PROD-009,Volt USB-C Docking Station,Technology  ,Accessories,$169.00,101.40,Volt Tech
+PROD-010,CloudDrive 2TB Portable SSD,Technology,Storage, 199.0 ,131.34,CloudDrive Inc
+PROD-011,ErgoMax Executive Mesh Chair,Furniture,Chairs,489.00,USD 317.85,ErgoMax Living
+PROD-012,ErgoMax Task Swivel Chair,Furniture,Chairs,279.00,186.93,ErgoMax Living
+PROD-013,Lumina Electric Standing Desk,Furniture,  DESKS ,649.00,441.32,Lumina Office
+PROD-014,Lumina Walnut Conference Table,Furniture,Tables,1150.00,816.50,Lumina Office
+PROD-015,OakCraft 5-Tier Bookcase,Furniture,Bookcases,329.00,217.14,OakCraft Furnishings
+PROD-016,OakCraft Modular Filing Cabinet,Furniture,Storage,259.00,165.76,OakCraft Furnishings
+PROD-017,StudioLED Architect Desk Lamp,Furniture,Lighting,89.00,,StudioLED
+PROD-018,Acoustic Felt Desk Divider,Furniture,Accessories,119.00, 66.6 ,Lumina Office
+PROD-019,BrightPage Premium Copy Paper (Case),Office Supplies,Paper,48.00,$29.28,BrightPage Co
+PROD-020,BrightPage Recycled Notebooks (12-Pk),Office Supplies,Paper,32.00,USD 16.64,BrightPage Co
+PROD-021,InkFlow Laser Toner Cartridge,Office Supplies,Supplies,115.00,$67.85,InkFlow Supplies
+PROD-022,InkFlow Gel Pens (24-Pack),Office Supplies,  ART & WRITING ,24.00,11.52,InkFlow Supplies
+PROD-023,SecureBind Heavy Duty Shredder,Office Supplies,Machines,219.00,146.73,SecureBind Corp
+PROD-024,SecureBind Thermal Laminator,Office Supplies,Machines,USD 139.00,90.35,SecureBind Corp
+PROD-025,DeskMate Bamboo Organizer Set,office supplies,binders & org, 42.0 ,,DeskMate Studio
+PROD-026,DeskMate Heavy-Duty Binders (6-Pk),Office Supplies,  BINDERS & ORG ,$36.00,19.08,DeskMate Studio
+PROD-027,CloudRouter Wi-Fi 6E Mesh Kit,networking,  ROUTERS ,349.00,247.79,CloudRouter Labs
+PROD-028,CloudRouter 16-Port Gigabit Switch,Networking,Switches,$229.00,158.01,CloudRouter Labs
+PROD-029,SafePower 1500VA UPS Battery,Networking,Power Backup,215.00, 156.9 ,SafePower Systems
+PROD-030,SafePower Surge Strip Pro,Networking,Power Backup,45.00,25.65,SafePower Systems
+PROD-028,CloudRouter 16-Port Gigabit Switch,Networking,Switches,$229.00,158.01,CloudRouter Labs
+PROD-016,OakCraft Modular Filing Cabinet,Furniture,Storage,259.00,165.76,OakCraft Furnishings
+PROD-024,SecureBind Thermal Laminator,Office Supplies,Machines,USD 139.00,90.35,SecureBind Corp
+PROD-018,Acoustic Felt Desk Divider,Furniture,Accessories,119.00, 66.6 ,Lumina Office
