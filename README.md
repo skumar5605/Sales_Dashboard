@@ -11,28 +11,46 @@ An end-to-end sales analytics project that extracts and joins operational tables
 ```text
 Sales_analysis/
 ├── data/
-│   └── raw/
-│       ├── raw_customers.csv      # 495 raw customer rows (with duplicates, nulls, casing noise)
-│       ├── raw_products.csv       # 34 raw product rows (with duplicates, missing costs, $ strings)
-│       └── raw_sales.csv          # 5,330 raw transactions (mixed date formats, missing values, duplicates)
+│   ├── raw/
+│   │   ├── raw_customers.csv       # 495 raw customer rows (duplicates, nulls, casing noise)
+│   │   ├── raw_products.csv        # 34 raw product rows (duplicates, missing costs, $ strings)
+│   │   └── raw_sales.csv           # 5,330 raw transactions (mixed date formats, nulls, duplicates)
+│   └── interim/
+│       └── joined_sales_raw.csv    # 5,330 SQL-joined rows (26 columns across 3 tables)
+├── docs/
+│   └── sql_extraction_audit.md     # SQL key-uniqueness, join completeness & anomaly audit
 ├── sql/
-│   ├── 01_schema.sql              # MySQL 8.0 DDL for customer, product, sales tables
-│   └── 02_verify_raw_counts.sql   # Sanity-check row count query
+│   ├── 01_schema.sql               # MySQL 8.0 DDL for customer, product, sales tables
+│   ├── 02_verify_raw_counts.sql    # Sanity-check row count query
+│   ├── 03_extract_joined_sales.sql # Deduplicated 3-table SQL JOIN extraction query
+│   └── 04_raw_kpi_checks.sql       # Raw SQL integrity, orphan FK & anomaly checks
 ├── src/
-│   ├── generate_raw_data.py       # Reproducible raw dataset generator
-│   └── load_to_mysql.py           # Loads raw CSVs into MySQL `sales_analytics` database
-├── PROJECT_SCHEDULE.md            # 7-day execution tracker
-├── requirements.txt               # Python dependencies
+│   ├── generate_raw_data.py        # Reproducible raw dataset generator
+│   ├── load_to_mysql.py            # Loads raw CSVs into MySQL `sales_analytics` database
+│   └── sql_extractor.py            # Runs SQL joins (MySQL or local SQLite mirror) & audit
+├── tests/
+│   └── test_sql_extraction.py      # Unit tests for multi-table SQL extraction
+├── PROJECT_SCHEDULE.md
+├── requirements.txt                # Python dependencies
 └── README.md
 ```
 
 ---
 
- Quick Start
+## Quick Start
 
 ```bash
 pip install -r requirements.txt
+
+# 1. Generate raw datasets
 python src/generate_raw_data.py
-# Optional (when local MySQL server is running & env vars are configured):
+
+# 2. Optional: load raw tables into a local MySQL 8.0 server
 python src/load_to_mysql.py
+
+# 3. Extract joined sales + product + customer dataset & audit report
+python src/sql_extractor.py --source auto
+
+# 4. Run unit tests
+python -m unittest discover -s tests -v
 ```

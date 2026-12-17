@@ -7,7 +7,7 @@
 ## Progress Tracker
 
 - [x] **Day 1 (2026-12-16):** Project setup, 7-day schedule, MySQL 3-table schema (`sales`, `product`, `customer`), and raw dataset generator (with realistic dirty data)
-- [ ] **Day 2 (2026-12-17):** SQL extraction and multi-table `JOIN` pipeline (`sales` + `product` + `customer`), raw data audit, and local/MySQL extraction runner
+- [x] **Day 2 (2026-12-17):** SQL extraction and multi-table `JOIN` pipeline (`sales` + `product` + `customer`), raw data audit, and local/MySQL extraction runner
 - [ ] **Day 3 (2026-12-18):** Pandas data cleaning pipeline (missing values, duplicates, inconsistent date/text/currency formats), star-schema CSV exports, data quality report, and unit tests
 - [ ] **Day 4 (2026-12-19):** Exploratory Data Analysis (EDA) across revenue, regional performance, product categories, and monthly sales trends + business insights report & charts
 - [ ] **Day 5 (2026-12-20):** Power BI star-schema data model documentation, DAX measures for 4 core KPIs (Total Sales, Total Profit, Sales Growth, Top Products), metric definitions, Power Query M, and theme JSON
