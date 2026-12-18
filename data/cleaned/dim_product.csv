@@ -1,0 +1,31 @@
+product_id,product_name,category,sub_category,catalog_unit_price,unit_cost,supplier
+PROD-001,"Apex Pro Laptop 15""",Technology,Laptops,1299.0,935.3,Apex Systems
+PROD-002,"Apex Ultrabook Air 13""",Technology,Laptops,999.0,739.26,Apex Systems
+PROD-003,"Quantum 27"" 4K Monitor",Technology,Monitors,449.0,309.81,Quantum Display
+PROD-004,"Quantum Curved 34"" Monitor",Technology,Monitors,679.0,475.3,Quantum Display
+PROD-005,Nova Wireless Mechanical Keyboard,Technology,Accessories,129.0,74.82,Nova Peripherals
+PROD-006,Nova Precision Ergonomic Mouse,Technology,Accessories,79.0,43.45,Nova Peripherals
+PROD-007,Pulse Noise-Canceling Headset,Technology,Audio,249.0,154.38,Pulse Acoustics
+PROD-008,Pulse Conference Speakerphone,Technology,Audio,189.0,121.0,Pulse Acoustics
+PROD-009,Volt Usb-C Docking Station,Technology,Accessories,169.0,101.4,Volt Tech
+PROD-010,Clouddrive 2Tb Portable Ssd,Technology,Storage,199.0,131.34,Clouddrive Inc
+PROD-011,Ergomax Executive Mesh Chair,Furniture,Chairs,489.0,317.85,Ergomax Living
+PROD-012,Ergomax Task Swivel Chair,Furniture,Chairs,279.0,186.93,Ergomax Living
+PROD-013,Lumina Electric Standing Desk,Furniture,Desks,649.0,441.32,Lumina Office
+PROD-014,Lumina Walnut Conference Table,Furniture,Tables,1150.0,816.5,Lumina Office
+PROD-015,Oakcraft 5-Tier Bookcase,Furniture,Bookcases,329.0,217.14,Oakcraft Furnishings
+PROD-016,Oakcraft Modular Filing Cabinet,Furniture,Storage,259.0,165.76,Oakcraft Furnishings
+PROD-017,Studioled Architect Desk Lamp,Furniture,Lighting,89.0,58.74,Studioled
+PROD-018,Acoustic Felt Desk Divider,Furniture,Accessories,119.0,66.6,Lumina Office
+PROD-019,Brightpage Premium Copy Paper (Case),Office Supplies,Paper,48.0,29.28,Brightpage Co
+PROD-020,Brightpage Recycled Notebooks (12-Pk),Office Supplies,Paper,32.0,16.64,Brightpage Co
+PROD-021,Inkflow Laser Toner Cartridge,Office Supplies,Supplies,115.0,67.85,Inkflow Supplies
+PROD-022,Inkflow Gel Pens (24-Pack),Office Supplies,Art & Writing,24.0,11.52,Inkflow Supplies
+PROD-023,Securebind Heavy Duty Shredder,Office Supplies,Machines,219.0,146.73,Securebind Corp
+PROD-024,Securebind Thermal Laminator,Office Supplies,Machines,139.0,90.35,Securebind Corp
+PROD-025,Deskmate Bamboo Organizer Set,Office Supplies,Binders & Org,42.0,24.78,Deskmate Studio
+PROD-026,Deskmate Heavy-Duty Binders (6-Pk),Office Supplies,Binders & Org,36.0,19.08,Deskmate Studio
+PROD-027,Cloudrouter Wi-Fi 6E Mesh Kit,Networking,Routers,349.0,247.79,Cloudrouter Labs
+PROD-028,Cloudrouter 16-Port Gigabit Switch,Networking,Switches,229.0,158.01,Cloudrouter Labs
+PROD-029,Safepower 1500Va Ups Battery,Networking,Power Backup,215.0,156.9,Safepower Systems
+PROD-030,Safepower Surge Strip Pro,Networking,Power Backup,45.0,25.65,Safepower Systems

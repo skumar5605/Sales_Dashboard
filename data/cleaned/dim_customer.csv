@@ -1,0 +1,481 @@
+customer_id,customer_name,email,segment,region,city,state,signup_date
+CUST-0001,Liam Moore,liam.moore1@example.com,Home Office,West,Seattle,Wa,2022-03-19
+CUST-0002,James Verma,james.verma2@example.com,Corporate,South,Austin,Tx,2024-04-14
+CUST-0003,Ethan Anderson,ethan.anderson3@example.com,Consumer,North,Detroit,Mi,2022-03-03
+CUST-0004,Ella Thomas,ella.thomas4@example.com,Home Office,West,Denver,Co,2023-11-02
+CUST-0005,Sophia Brown,sophia.brown5@example.com,Consumer,East,Philadelphia,Pa,2022-05-25
+CUST-0006,Amelia Brown,not_provided@example.com,Consumer,West,Seattle,Wa,2022-05-06
+CUST-0007,Arjun Nair,arjun.nair7@example.com,Consumer,North,Chicago,Il,2023-01-31
+CUST-0008,James Jackson,james.jackson8@example.com,Consumer,South,Atlanta,Ga,2022-01-28
+CUST-0009,Alexander Garcia,alexander.garcia9@example.com,Corporate,East,Boston,Ma,2023-03-31
+CUST-0010,Benjamin Moore,benjamin.moore10@example.com,Consumer,West,Denver,Co,2023-02-20
+CUST-0011,James Anderson,james.anderson11@example.com,Consumer,West,Seattle,Wa,2022-11-05
+CUST-0012,Liam Jones,liam.jones12@example.com,Consumer,West,Denver,Co,2023-02-09
+CUST-0013,Ananya Williams,ananya.williams13@example.com,Corporate,East,Philadelphia,Pa,2023-03-20
+CUST-0014,Harper Moore,harper.moore14@example.com,Consumer,North,Chicago,Il,2023-03-21
+CUST-0015,Lucas Miller,lucas.miller15@example.com,Consumer,West,Seattle,Wa,2022-05-17
+CUST-0016,Ella Johnson,ella.johnson16@example.com,Consumer,East,Boston,Ma,2023-03-03
+CUST-0017,Ananya Johnson,ananya.johnson17@example.com,Consumer,South,Atlanta,Ga,2023-08-23
+CUST-0018,James Walker,james.walker18@example.com,Corporate,South,Austin,Tx,2022-02-03
+CUST-0019,Daniel Verma,not_provided@example.com,Home Office,Central,Dallas,Tx,2022-06-12
+CUST-0020,Emma Brown,emma.brown20@example.com,Consumer,Central,Dallas,Tx,2023-04-12
+CUST-0021,Aarav Lewis,aarav.lewis21@example.com,Consumer,Central,Dallas,Tx,2022-03-02
+CUST-0022,Amelia Walker,amelia.walker22@example.com,Corporate,West,San Francisco,Ca,2024-05-24
+CUST-0023,Sophia Verma,sophia.verma23@example.com,Corporate,Central,Columbus,Oh,2023-01-11
+CUST-0024,Noah Patel,noah.patel24@example.com,Consumer,South,Miami,Fl,2022-09-28
+CUST-0025,Emma Anderson,emma.anderson25@example.com,Consumer,Central,Dallas,Tx,2023-11-05
+CUST-0026,Lucas Lee,lucas.lee26@example.com,Home Office,North,Minneapolis,Mn,2022-04-09
+CUST-0027,Ethan Davis,ethan.davis27@example.com,Consumer,North,Minneapolis,Mn,2022-04-13
+CUST-0028,Chloe Walker,chloe.walker28@example.com,Corporate,North,Detroit,Mi,2022-03-01
+CUST-0029,Emma Jones,not_provided@example.com,Consumer,East,New York,Ny,2023-05-02
+CUST-0030,Aarav Jackson,aarav.jackson30@example.com,Home Office,South,Miami,Fl,2023-03-31
+CUST-0031,Alexander Davis,alexander.davis31@example.com,Consumer,South,Austin,Tx,2024-04-13
+CUST-0032,Arjun Jackson,arjun.jackson32@example.com,Corporate,Central,Dallas,Tx,2024-05-31
+CUST-0033,Ella Lee,ella.lee33@example.com,Consumer,Central,Kansas City,Mo,2023-09-10
+CUST-0034,Chloe Verma,chloe.verma34@example.com,Consumer,South,Miami,Fl,2022-10-22
+CUST-0035,Mia Verma,mia.verma35@example.com,Corporate,Central,Columbus,Oh,2022-07-02
+CUST-0036,Amelia Verma,amelia.verma36@example.com,Corporate,Central,Columbus,Oh,2022-04-29
+CUST-0037,Noah Jackson,noah.jackson37@example.com,Corporate,East,Boston,Ma,2024-06-15
+CUST-0038,Amelia Johnson,amelia.johnson38@example.com,Consumer,East,New York,Ny,2023-05-31
+CUST-0039,Rohan Smith,rohan.smith39@example.com,Consumer,West,San Francisco,Ca,2023-03-16
+CUST-0040,Chloe Anderson,chloe.anderson40@example.com,Consumer,South,Miami,Fl,2022-11-24
+CUST-0041,Noah Nair,noah.nair41@example.com,Corporate,Central,Columbus,Oh,2023-07-06
+CUST-0042,Mia Clark,mia.clark42@example.com,Corporate,West,San Francisco,Ca,2022-04-20
+CUST-0043,Sophia Martinez,sophia.martinez43@example.com,Home Office,North,Chicago,Il,2023-10-27
+CUST-0044,Benjamin Anderson,benjamin.anderson44@example.com,Corporate,Central,Dallas,Tx,2023-08-23
+CUST-0045,Amelia Williams,not_provided@example.com,Corporate,North,Detroit,Mi,2024-03-29
+CUST-0046,Aarav Brown,aarav.brown46@example.com,Home Office,North,Detroit,Mi,2023-12-22
+CUST-0047,James Verma,james.verma47@example.com,Corporate,East,Philadelphia,Pa,2022-03-19
+CUST-0048,Rohan Thomas,not_provided@example.com,Corporate,West,Seattle,Wa,2022-02-19
+CUST-0049,Isabella Walker,isabella.walker49@example.com,Corporate,East,Boston,Ma,2022-08-18
+CUST-0050,Chloe Jones,chloe.jones50@example.com,Consumer,West,Seattle,Wa,2024-04-26
+CUST-0051,Liam Garcia,liam.garcia51@example.com,Corporate,West,Seattle,Wa,2022-12-27
+CUST-0052,Chloe Garcia,chloe.garcia52@example.com,Consumer,East,Boston,Ma,2023-03-03
+CUST-0053,Olivia Moore,olivia.moore53@example.com,Consumer,South,Atlanta,Ga,2023-04-22
+CUST-0054,Chloe Thomas,chloe.thomas54@example.com,Consumer,East,New York,Ny,2023-12-21
+CUST-0055,Priya Jones,priya.jones55@example.com,Consumer,East,Boston,Ma,2023-10-20
+CUST-0056,Sophia Brown,sophia.brown56@example.com,Consumer,West,Denver,Co,2022-04-18
+CUST-0057,Benjamin Davis,benjamin.davis57@example.com,Consumer,Central,Kansas City,Mo,2023-08-31
+CUST-0058,Olivia Williams,olivia.williams58@example.com,Consumer,Central,Columbus,Oh,2024-06-10
+CUST-0059,Alexander Johnson,alexander.johnson59@example.com,Home Office,South,Austin,Tx,2024-04-26
+CUST-0060,Priya Jones,priya.jones60@example.com,Corporate,South,Miami,Fl,2024-01-30
+CUST-0061,Kavya Miller,kavya.miller61@example.com,Consumer,Central,Columbus,Oh,2023-04-24
+CUST-0062,Benjamin Nair,benjamin.nair62@example.com,Consumer,East,Philadelphia,Pa,2023-04-24
+CUST-0063,Ethan Sharma,ethan.sharma63@example.com,Consumer,West,Denver,Co,2023-01-14
+CUST-0064,Sophia Jackson,sophia.jackson64@example.com,Corporate,West,Denver,Co,2023-03-06
+CUST-0065,Arjun Thomas,arjun.thomas65@example.com,Corporate,Central,Kansas City,Mo,2024-05-15
+CUST-0066,Chloe Sharma,chloe.sharma66@example.com,Corporate,North,Chicago,Il,2022-02-06
+CUST-0067,Chloe Smith,chloe.smith67@example.com,Corporate,South,Atlanta,Ga,2022-08-28
+CUST-0068,Alexander Moore,alexander.moore68@example.com,Home Office,West,Seattle,Wa,2023-11-28
+CUST-0069,Lucas Sharma,lucas.sharma69@example.com,Corporate,Central,Kansas City,Mo,2023-04-23
+CUST-0070,Aarav Moore,aarav.moore70@example.com,Corporate,Central,Columbus,Oh,2022-09-27
+CUST-0071,Lucas Thomas,lucas.thomas71@example.com,Home Office,East,Philadelphia,Pa,2023-07-29
+CUST-0072,Sophia Patel,sophia.patel72@example.com,Consumer,South,Atlanta,Ga,2024-04-03
+CUST-0073,Ella Anderson,ella.anderson73@example.com,Consumer,Central,Kansas City,Mo,2024-03-09
+CUST-0074,Ella Clark,ella.clark74@example.com,Corporate,Central,Dallas,Tx,2023-04-22
+CUST-0075,Mason Lee,mason.lee75@example.com,Corporate,North,Chicago,Il,2022-08-14
+CUST-0076,Amelia Taylor,amelia.taylor76@example.com,Consumer,Central,Dallas,Tx,2023-12-10
+CUST-0077,Emma Sharma,emma.sharma77@example.com,Consumer,Central,Columbus,Oh,2022-09-22
+CUST-0078,Aarav Lee,aarav.lee78@example.com,Consumer,North,Minneapolis,Mn,2022-12-13
+CUST-0079,Ethan Smith,ethan.smith79@example.com,Consumer,East,Philadelphia,Pa,2022-04-10
+CUST-0080,Arjun Brown,arjun.brown80@example.com,Consumer,South,Atlanta,Ga,2022-08-07
+CUST-0081,Rohan Thomas,rohan.thomas81@example.com,Consumer,North,Chicago,Il,2022-10-15
+CUST-0082,Emma Hernandez,emma.hernandez82@example.com,Corporate,South,Austin,Tx,2023-05-28
+CUST-0083,Ella Lee,ella.lee83@example.com,Home Office,South,Austin,Tx,2023-05-17
+CUST-0084,Lucas Smith,lucas.smith84@example.com,Consumer,West,San Francisco,Ca,2022-07-14
+CUST-0085,Chloe Thomas,chloe.thomas85@example.com,Corporate,Central,Columbus,Oh,2024-01-14
+CUST-0086,Sophia Jackson,not_provided@example.com,Consumer,East,New York,Ny,2024-06-11
+CUST-0087,Isabella Verma,isabella.verma87@example.com,Consumer,North,Minneapolis,Mn,2023-10-12
+CUST-0088,Priya Johnson,priya.johnson88@example.com,Consumer,South,Miami,Fl,2024-02-26
+CUST-0089,Ethan Moore,not_provided@example.com,Consumer,West,Denver,Co,2024-04-11
+CUST-0090,Arjun Anderson,arjun.anderson90@example.com,Consumer,South,Austin,Tx,2023-09-07
+CUST-0091,Mason Hernandez,mason.hernandez91@example.com,Home Office,Central,Columbus,Oh,2023-08-05
+CUST-0092,Isabella Moore,isabella.moore92@example.com,Corporate,Central,Columbus,Oh,2024-02-19
+CUST-0093,Amelia Thomas,amelia.thomas93@example.com,Consumer,Central,Columbus,Oh,2023-07-18
+CUST-0094,Sophia Patel,sophia.patel94@example.com,Consumer,North,Minneapolis,Mn,2022-12-06
+CUST-0095,Noah Smith,noah.smith95@example.com,Home Office,East,Philadelphia,Pa,2022-11-06
+CUST-0096,Ethan Sharma,ethan.sharma96@example.com,Corporate,East,New York,Ny,2024-05-13
+CUST-0097,Benjamin Clark,benjamin.clark97@example.com,Home Office,North,Detroit,Mi,2022-11-16
+CUST-0098,Alexander Thomas,alexander.thomas98@example.com,Consumer,West,Seattle,Wa,2023-05-04
+CUST-0099,Rohan Miller,rohan.miller99@example.com,Corporate,Central,Kansas City,Mo,2022-01-28
+CUST-0100,Benjamin Williams,benjamin.williams100@example.com,Consumer,Central,Kansas City,Mo,2022-06-11
+CUST-0101,Arjun Verma,arjun.verma101@example.com,Consumer,West,San Francisco,Ca,2022-09-24
+CUST-0102,Emma Davis,emma.davis102@example.com,Consumer,East,Philadelphia,Pa,2023-01-27
+CUST-0103,Ella Williams,ella.williams103@example.com,Consumer,North,Chicago,Il,2022-12-09
+CUST-0104,Liam Anderson,liam.anderson104@example.com,Corporate,North,Detroit,Mi,2024-06-08
+CUST-0105,Alexander Miller,alexander.miller105@example.com,Corporate,North,Detroit,Mi,2022-02-18
+CUST-0106,Benjamin Nair,benjamin.nair106@example.com,Consumer,Central,Dallas,Tx,2022-09-10
+CUST-0107,Chloe Garcia,chloe.garcia107@example.com,Consumer,East,Philadelphia,Pa,2022-09-30
+CUST-0108,Chloe Walker,chloe.walker108@example.com,Consumer,Central,Kansas City,Mo,2022-02-06
+CUST-0109,Mason Lewis,mason.lewis109@example.com,Corporate,West,Seattle,Wa,2022-12-21
+CUST-0110,Isabella Davis,isabella.davis110@example.com,Consumer,South,Miami,Fl,2023-01-03
+CUST-0111,Kavya Garcia,kavya.garcia111@example.com,Corporate,Central,Dallas,Tx,2024-04-25
+CUST-0112,Rohan Jones,rohan.jones112@example.com,Consumer,West,Denver,Co,2024-03-30
+CUST-0113,Priya Garcia,not_provided@example.com,Consumer,West,Denver,Co,2023-02-01
+CUST-0114,James Lee,james.lee114@example.com,Corporate,Central,Dallas,Tx,2022-10-17
+CUST-0115,Sophia Lee,sophia.lee115@example.com,Corporate,Central,Columbus,Oh,2024-06-16
+CUST-0116,Benjamin Garcia,benjamin.garcia116@example.com,Consumer,South,Atlanta,Ga,2023-06-12
+CUST-0117,Lucas Jackson,lucas.jackson117@example.com,Consumer,North,Detroit,Mi,2023-09-22
+CUST-0118,Benjamin Davis,benjamin.davis118@example.com,Home Office,West,Denver,Co,2024-04-19
+CUST-0119,Lucas Smith,lucas.smith119@example.com,Consumer,West,Denver,Co,2022-05-21
+CUST-0120,Lucas Sharma,lucas.sharma120@example.com,Corporate,East,New York,Ny,2022-03-27
+CUST-0121,Benjamin Miller,benjamin.miller121@example.com,Home Office,South,Miami,Fl,2024-03-26
+CUST-0122,Amelia Jones,amelia.jones122@example.com,Consumer,North,Minneapolis,Mn,2024-03-02
+CUST-0123,Rohan Moore,rohan.moore123@example.com,Corporate,North,Chicago,Il,2023-11-04
+CUST-0124,Amelia Patel,amelia.patel124@example.com,Corporate,North,Minneapolis,Mn,2022-12-22
+CUST-0125,Isabella Brown,isabella.brown125@example.com,Corporate,West,San Francisco,Ca,2024-05-15
+CUST-0126,Liam Lee,liam.lee126@example.com,Consumer,North,Detroit,Mi,2023-08-12
+CUST-0127,Mia Anderson,mia.anderson127@example.com,Corporate,Central,Dallas,Tx,2022-01-06
+CUST-0128,Ananya Miller,ananya.miller128@example.com,Consumer,East,Boston,Ma,2022-08-23
+CUST-0129,Emma Garcia,not_provided@example.com,Corporate,East,Boston,Ma,2024-01-30
+CUST-0130,Priya Smith,not_provided@example.com,Home Office,East,Philadelphia,Pa,2023-03-05
+CUST-0131,Kavya Smith,kavya.smith131@example.com,Consumer,East,New York,Ny,2023-04-15
+CUST-0132,Noah Miller,noah.miller132@example.com,Consumer,South,Miami,Fl,2023-07-04
+CUST-0133,Isabella Smith,isabella.smith133@example.com,Corporate,North,Detroit,Mi,2022-04-04
+CUST-0134,Amelia Smith,amelia.smith134@example.com,Consumer,East,Philadelphia,Pa,2023-12-27
+CUST-0135,Amelia Wilson,amelia.wilson135@example.com,Consumer,East,New York,Ny,2022-07-15
+CUST-0136,Noah Jackson,noah.jackson136@example.com,Home Office,West,Seattle,Wa,2024-04-14
+CUST-0137,Mason Nair,mason.nair137@example.com,Consumer,South,Austin,Tx,2022-03-05
+CUST-0138,Isabella Moore,isabella.moore138@example.com,Home Office,West,Seattle,Wa,2022-08-20
+CUST-0139,Liam Lewis,liam.lewis139@example.com,Consumer,Central,Kansas City,Mo,2023-07-09
+CUST-0140,Aarav Williams,aarav.williams140@example.com,Corporate,East,Boston,Ma,2022-01-05
+CUST-0141,Lucas Moore,lucas.moore141@example.com,Corporate,North,Minneapolis,Mn,2022-08-05
+CUST-0142,Ella Smith,ella.smith142@example.com,Consumer,North,Minneapolis,Mn,2023-12-31
+CUST-0143,Emma Smith,emma.smith143@example.com,Home Office,Central,Columbus,Oh,2022-03-04
+CUST-0144,Ethan Nair,ethan.nair144@example.com,Consumer,North,Minneapolis,Mn,2023-08-25
+CUST-0145,Ananya Williams,ananya.williams145@example.com,Consumer,East,Boston,Ma,2023-04-06
+CUST-0146,Alexander Clark,not_provided@example.com,Consumer,West,Seattle,Wa,2023-01-22
+CUST-0147,Ananya Garcia,ananya.garcia147@example.com,Consumer,East,Philadelphia,Pa,2022-10-07
+CUST-0148,Alexander Patel,alexander.patel148@example.com,Consumer,Central,Columbus,Oh,2023-05-26
+CUST-0149,Noah Walker,noah.walker149@example.com,Home Office,North,Chicago,Il,2022-04-25
+CUST-0150,James Garcia,james.garcia150@example.com,Home Office,East,Boston,Ma,2023-05-05
+CUST-0151,Noah Davis,noah.davis151@example.com,Consumer,North,Chicago,Il,2023-05-27
+CUST-0152,Benjamin Jones,benjamin.jones152@example.com,Corporate,Central,Columbus,Oh,2022-07-16
+CUST-0153,Emma Williams,emma.williams153@example.com,Home Office,North,Minneapolis,Mn,2022-08-23
+CUST-0154,Arjun Johnson,arjun.johnson154@example.com,Consumer,South,Austin,Tx,2022-03-23
+CUST-0155,Daniel Garcia,daniel.garcia155@example.com,Corporate,North,Minneapolis,Mn,2022-05-26
+CUST-0156,Lucas Wilson,lucas.wilson156@example.com,Corporate,East,Boston,Ma,2023-04-13
+CUST-0157,Harper Wilson,harper.wilson157@example.com,Corporate,South,Austin,Tx,2023-07-05
+CUST-0158,Priya Thomas,priya.thomas158@example.com,Consumer,West,Denver,Co,2023-12-05
+CUST-0159,Alexander Walker,alexander.walker159@example.com,Consumer,West,Seattle,Wa,2023-07-21
+CUST-0160,Amelia Davis,amelia.davis160@example.com,Corporate,North,Minneapolis,Mn,2023-07-19
+CUST-0161,Isabella Jones,isabella.jones161@example.com,Home Office,South,Atlanta,Ga,2023-10-17
+CUST-0162,Benjamin Brown,benjamin.brown162@example.com,Corporate,South,Atlanta,Ga,2022-04-25
+CUST-0163,Noah Martinez,noah.martinez163@example.com,Consumer,East,Philadelphia,Pa,2022-11-02
+CUST-0164,Mason Williams,mason.williams164@example.com,Consumer,South,Atlanta,Ga,2022-04-28
+CUST-0165,Chloe Anderson,chloe.anderson165@example.com,Home Office,North,Detroit,Mi,2023-03-01
+CUST-0166,Daniel Nair,daniel.nair166@example.com,Consumer,East,Boston,Ma,2023-03-21
+CUST-0167,Priya Lee,priya.lee167@example.com,Home Office,West,Denver,Co,2022-04-17
+CUST-0168,Kavya Walker,kavya.walker168@example.com,Consumer,East,Boston,Ma,2022-09-24
+CUST-0169,James Williams,james.williams169@example.com,Corporate,West,San Francisco,Ca,2024-05-31
+CUST-0170,Ethan Miller,ethan.miller170@example.com,Consumer,Central,Kansas City,Mo,2022-08-27
+CUST-0171,Rohan Brown,not_provided@example.com,Corporate,West,San Francisco,Ca,2022-11-24
+CUST-0172,Ella Miller,ella.miller172@example.com,Consumer,West,San Francisco,Ca,2022-12-01
+CUST-0173,Emma Walker,emma.walker173@example.com,Consumer,North,Minneapolis,Mn,2022-08-07
+CUST-0174,Alexander Williams,alexander.williams174@example.com,Consumer,North,Minneapolis,Mn,2023-02-22
+CUST-0175,Ethan Johnson,ethan.johnson175@example.com,Consumer,North,Detroit,Mi,2024-04-16
+CUST-0176,Olivia Johnson,olivia.johnson176@example.com,Home Office,South,Atlanta,Ga,2024-04-05
+CUST-0177,Arjun Moore,arjun.moore177@example.com,Corporate,West,San Francisco,Ca,2022-05-24
+CUST-0178,Alexander Johnson,alexander.johnson178@example.com,Consumer,West,Seattle,Wa,2022-09-17
+CUST-0179,Ella Clark,ella.clark179@example.com,Corporate,West,San Francisco,Ca,2022-09-18
+CUST-0180,James Johnson,james.johnson180@example.com,Corporate,Central,Kansas City,Mo,2022-11-13
+CUST-0181,Arjun Moore,arjun.moore181@example.com,Home Office,West,Seattle,Wa,2023-03-09
+CUST-0182,Kavya Lewis,kavya.lewis182@example.com,Corporate,North,Minneapolis,Mn,2022-07-18
+CUST-0183,Rohan Davis,rohan.davis183@example.com,Consumer,East,Philadelphia,Pa,2022-11-20
+CUST-0184,Harper Davis,not_provided@example.com,Consumer,West,Denver,Co,2022-08-10
+CUST-0185,Liam Hernandez,liam.hernandez185@example.com,Corporate,North,Minneapolis,Mn,2022-10-07
+CUST-0186,Noah Williams,noah.williams186@example.com,Consumer,Central,Columbus,Oh,2024-04-09
+CUST-0187,Liam Patel,liam.patel187@example.com,Home Office,North,Chicago,Il,2023-10-24
+CUST-0188,Ananya Davis,ananya.davis188@example.com,Consumer,East,Philadelphia,Pa,2022-11-08
+CUST-0189,James Garcia,james.garcia189@example.com,Home Office,Central,Columbus,Oh,2024-03-04
+CUST-0190,Priya Walker,priya.walker190@example.com,Corporate,East,New York,Ny,2022-09-18
+CUST-0191,Ananya Taylor,ananya.taylor191@example.com,Consumer,West,San Francisco,Ca,2022-02-16
+CUST-0192,Isabella Hernandez,isabella.hernandez192@example.com,Consumer,East,New York,Ny,2023-11-16
+CUST-0193,Ella Thomas,ella.thomas193@example.com,Corporate,North,Chicago,Il,2023-08-25
+CUST-0194,Mia Martinez,mia.martinez194@example.com,Consumer,South,Austin,Tx,2022-03-27
+CUST-0195,Liam Lewis,liam.lewis195@example.com,Corporate,Central,Dallas,Tx,2022-06-25
+CUST-0196,Sophia Johnson,sophia.johnson196@example.com,Home Office,West,Seattle,Wa,2024-02-04
+CUST-0197,Aarav Walker,aarav.walker197@example.com,Corporate,North,Minneapolis,Mn,2023-10-12
+CUST-0198,Rohan Brown,rohan.brown198@example.com,Home Office,Central,Kansas City,Mo,2024-06-05
+CUST-0199,Ananya Anderson,ananya.anderson199@example.com,Corporate,East,Boston,Ma,2023-12-28
+CUST-0200,Mason Smith,mason.smith200@example.com,Consumer,West,Denver,Co,2023-05-14
+CUST-0201,Alexander Nair,alexander.nair201@example.com,Home Office,Central,Dallas,Tx,2022-04-03
+CUST-0202,Emma Johnson,emma.johnson202@example.com,Home Office,North,Minneapolis,Mn,2022-06-10
+CUST-0203,Ella Lewis,ella.lewis203@example.com,Consumer,Central,Kansas City,Mo,2024-04-08
+CUST-0204,Mia Garcia,mia.garcia204@example.com,Corporate,East,Boston,Ma,2023-08-03
+CUST-0205,James Brown,james.brown205@example.com,Consumer,North,Chicago,Il,2023-06-02
+CUST-0206,Lucas Verma,not_provided@example.com,Home Office,North,Chicago,Il,2024-04-12
+CUST-0207,Benjamin Patel,benjamin.patel207@example.com,Corporate,North,Detroit,Mi,2024-04-24
+CUST-0208,Daniel Williams,daniel.williams208@example.com,Corporate,Central,Kansas City,Mo,2023-03-02
+CUST-0209,Harper Hernandez,harper.hernandez209@example.com,Corporate,East,Philadelphia,Pa,2022-03-30
+CUST-0210,Olivia Smith,olivia.smith210@example.com,Home Office,South,Austin,Tx,2023-09-16
+CUST-0211,Benjamin Moore,benjamin.moore211@example.com,Consumer,North,Chicago,Il,2022-01-23
+CUST-0212,Rohan Miller,rohan.miller212@example.com,Consumer,Central,Columbus,Oh,2023-03-17
+CUST-0213,James Davis,james.davis213@example.com,Consumer,East,Boston,Ma,2023-01-19
+CUST-0214,Aarav Miller,aarav.miller214@example.com,Corporate,East,New York,Ny,2022-12-21
+CUST-0215,Rohan Martinez,not_provided@example.com,Corporate,West,San Francisco,Ca,2024-01-21
+CUST-0216,Alexander Jones,alexander.jones216@example.com,Consumer,Central,Columbus,Oh,2024-06-01
+CUST-0217,Priya Martinez,priya.martinez217@example.com,Consumer,North,Detroit,Mi,2022-01-03
+CUST-0218,Mia Moore,mia.moore218@example.com,Consumer,East,New York,Ny,2022-03-23
+CUST-0219,Emma Martinez,emma.martinez219@example.com,Home Office,North,Chicago,Il,2024-02-16
+CUST-0220,Isabella Nair,isabella.nair220@example.com,Consumer,South,Miami,Fl,2023-09-05
+CUST-0221,Chloe Miller,chloe.miller221@example.com,Corporate,North,Detroit,Mi,2022-08-28
+CUST-0222,Olivia Taylor,olivia.taylor222@example.com,Corporate,West,Seattle,Wa,2022-04-28
+CUST-0223,Arjun Johnson,arjun.johnson223@example.com,Corporate,North,Minneapolis,Mn,2023-12-05
+CUST-0224,Noah Moore,noah.moore224@example.com,Consumer,South,Atlanta,Ga,2022-09-04
+CUST-0225,Sophia Smith,sophia.smith225@example.com,Consumer,West,San Francisco,Ca,2022-09-20
+CUST-0226,Benjamin Patel,benjamin.patel226@example.com,Home Office,West,Denver,Co,2024-01-30
+CUST-0227,Alexander Walker,not_provided@example.com,Consumer,East,Philadelphia,Pa,2022-09-06
+CUST-0228,Chloe Moore,chloe.moore228@example.com,Consumer,South,Miami,Fl,2023-01-08
+CUST-0229,Rohan Clark,rohan.clark229@example.com,Consumer,Central,Kansas City,Mo,2023-10-29
+CUST-0230,Arjun Nair,arjun.nair230@example.com,Consumer,East,Boston,Ma,2024-01-12
+CUST-0231,Ananya Williams,ananya.williams231@example.com,Corporate,South,Miami,Fl,2022-10-12
+CUST-0232,Ethan Williams,ethan.williams232@example.com,Corporate,Central,Dallas,Tx,2022-03-02
+CUST-0233,Ethan Garcia,ethan.garcia233@example.com,Corporate,North,Minneapolis,Mn,2023-03-18
+CUST-0234,Lucas Moore,lucas.moore234@example.com,Consumer,Central,Columbus,Oh,2022-03-20
+CUST-0235,Sophia Williams,sophia.williams235@example.com,Consumer,East,Philadelphia,Pa,2023-03-06
+CUST-0236,James Jackson,james.jackson236@example.com,Home Office,Central,Columbus,Oh,2023-11-05
+CUST-0237,Mia Miller,mia.miller237@example.com,Consumer,East,New York,Ny,2022-06-19
+CUST-0238,Noah Sharma,noah.sharma238@example.com,Home Office,South,Austin,Tx,2023-06-13
+CUST-0239,Arjun Walker,arjun.walker239@example.com,Consumer,Central,Kansas City,Mo,2023-02-04
+CUST-0240,Ananya Lewis,ananya.lewis240@example.com,Home Office,West,Seattle,Wa,2023-11-11
+CUST-0241,Mia Martinez,mia.martinez241@example.com,Consumer,North,Chicago,Il,2023-09-27
+CUST-0242,James Williams,james.williams242@example.com,Corporate,Central,Dallas,Tx,2023-09-30
+CUST-0243,Alexander Thomas,alexander.thomas243@example.com,Corporate,Central,Columbus,Oh,2022-07-09
+CUST-0244,Mia Anderson,mia.anderson244@example.com,Consumer,Central,Kansas City,Mo,2024-06-14
+CUST-0245,Amelia Hernandez,amelia.hernandez245@example.com,Consumer,West,Denver,Co,2024-05-07
+CUST-0246,Priya Johnson,priya.johnson246@example.com,Corporate,East,Boston,Ma,2023-03-25
+CUST-0247,Amelia Miller,amelia.miller247@example.com,Consumer,East,Boston,Ma,2022-10-20
+CUST-0248,Noah Taylor,not_provided@example.com,Consumer,Central,Dallas,Tx,2022-03-22
+CUST-0249,Kavya Hernandez,kavya.hernandez249@example.com,Home Office,North,Minneapolis,Mn,2022-12-27
+CUST-0250,Emma Moore,emma.moore250@example.com,Consumer,South,Miami,Fl,2023-01-12
+CUST-0251,Aarav Johnson,aarav.johnson251@example.com,Corporate,Central,Columbus,Oh,2023-06-01
+CUST-0252,Emma Garcia,emma.garcia252@example.com,Consumer,West,San Francisco,Ca,2024-06-07
+CUST-0253,Sophia Wilson,sophia.wilson253@example.com,Consumer,North,Detroit,Mi,2022-12-23
+CUST-0254,Noah Davis,noah.davis254@example.com,Corporate,Central,Dallas,Tx,2022-08-11
+CUST-0255,Noah Verma,noah.verma255@example.com,Consumer,Central,Kansas City,Mo,2022-12-17
+CUST-0256,Olivia Lee,olivia.lee256@example.com,Corporate,North,Chicago,Il,2024-03-21
+CUST-0257,Kavya Wilson,kavya.wilson257@example.com,Corporate,East,New York,Ny,2022-06-21
+CUST-0258,Alexander Sharma,alexander.sharma258@example.com,Consumer,South,Miami,Fl,2023-05-01
+CUST-0259,Daniel Thomas,daniel.thomas259@example.com,Corporate,North,Minneapolis,Mn,2023-12-20
+CUST-0260,Daniel Nair,daniel.nair260@example.com,Corporate,West,San Francisco,Ca,2022-03-23
+CUST-0261,Harper Martinez,harper.martinez261@example.com,Corporate,Central,Columbus,Oh,2022-11-29
+CUST-0262,Arjun Davis,arjun.davis262@example.com,Consumer,East,Philadelphia,Pa,2022-07-31
+CUST-0263,Alexander Wilson,alexander.wilson263@example.com,Consumer,Central,Columbus,Oh,2022-06-23
+CUST-0264,Priya Taylor,priya.taylor264@example.com,Corporate,East,New York,Ny,2022-01-31
+CUST-0265,Priya Verma,priya.verma265@example.com,Consumer,West,Seattle,Wa,2023-09-07
+CUST-0266,Lucas Clark,lucas.clark266@example.com,Consumer,East,Philadelphia,Pa,2022-07-13
+CUST-0267,Priya Clark,priya.clark267@example.com,Corporate,Central,Columbus,Oh,2023-04-30
+CUST-0268,Daniel Johnson,daniel.johnson268@example.com,Corporate,South,Austin,Tx,2022-01-12
+CUST-0269,Priya Walker,priya.walker269@example.com,Consumer,East,New York,Ny,2024-04-24
+CUST-0270,Sophia Walker,not_provided@example.com,Consumer,North,Chicago,Il,2022-08-25
+CUST-0271,Sophia Davis,sophia.davis271@example.com,Consumer,East,New York,Ny,2023-02-17
+CUST-0272,Chloe Johnson,chloe.johnson272@example.com,Home Office,West,San Francisco,Ca,2023-09-20
+CUST-0273,Mason Sharma,mason.sharma273@example.com,Consumer,West,Seattle,Wa,2022-07-04
+CUST-0274,Emma Jackson,emma.jackson274@example.com,Consumer,South,Miami,Fl,2024-04-01
+CUST-0275,James Moore,james.moore275@example.com,Consumer,East,New York,Ny,2023-02-20
+CUST-0276,Daniel Garcia,daniel.garcia276@example.com,Consumer,West,San Francisco,Ca,2022-09-02
+CUST-0277,Mason Brown,mason.brown277@example.com,Corporate,East,Philadelphia,Pa,2022-05-15
+CUST-0278,Lucas Jackson,lucas.jackson278@example.com,Corporate,Central,Kansas City,Mo,2023-07-22
+CUST-0279,Amelia Moore,amelia.moore279@example.com,Home Office,Central,Kansas City,Mo,2022-08-27
+CUST-0280,Ethan Williams,ethan.williams280@example.com,Corporate,East,New York,Ny,2024-01-03
+CUST-0281,Sophia Lee,sophia.lee281@example.com,Consumer,West,Seattle,Wa,2023-05-24
+CUST-0282,Olivia Garcia,olivia.garcia282@example.com,Consumer,West,Seattle,Wa,2023-02-07
+CUST-0283,Priya Miller,priya.miller283@example.com,Home Office,West,Denver,Co,2022-09-03
+CUST-0284,Emma Hernandez,emma.hernandez284@example.com,Consumer,East,New York,Ny,2024-05-03
+CUST-0285,Alexander Davis,alexander.davis285@example.com,Corporate,Central,Columbus,Oh,2023-08-29
+CUST-0286,Arjun Miller,arjun.miller286@example.com,Home Office,North,Minneapolis,Mn,2023-08-02
+CUST-0287,Arjun Walker,arjun.walker287@example.com,Corporate,East,New York,Ny,2023-04-11
+CUST-0288,Arjun Garcia,not_provided@example.com,Home Office,North,Chicago,Il,2022-12-21
+CUST-0289,Amelia Williams,amelia.williams289@example.com,Corporate,North,Minneapolis,Mn,2022-03-25
+CUST-0290,Ananya Williams,not_provided@example.com,Consumer,South,Miami,Fl,2022-06-17
+CUST-0291,Isabella Jackson,isabella.jackson291@example.com,Corporate,Central,Columbus,Oh,2023-04-19
+CUST-0292,James Wilson,james.wilson292@example.com,Corporate,Central,Kansas City,Mo,2023-02-05
+CUST-0293,Olivia Moore,olivia.moore293@example.com,Corporate,West,Seattle,Wa,2023-05-15
+CUST-0294,Arjun Garcia,arjun.garcia294@example.com,Corporate,South,Miami,Fl,2023-09-15
+CUST-0295,Olivia Walker,olivia.walker295@example.com,Corporate,Central,Columbus,Oh,2023-04-21
+CUST-0296,Chloe Martinez,chloe.martinez296@example.com,Consumer,East,Boston,Ma,2022-04-18
+CUST-0297,Noah Taylor,noah.taylor297@example.com,Consumer,East,New York,Ny,2023-03-05
+CUST-0298,Ananya Wilson,ananya.wilson298@example.com,Home Office,North,Detroit,Mi,2024-05-10
+CUST-0299,Rohan Martinez,rohan.martinez299@example.com,Home Office,East,Boston,Ma,2023-11-14
+CUST-0300,James Davis,james.davis300@example.com,Consumer,East,Boston,Ma,2023-01-30
+CUST-0301,Daniel Davis,daniel.davis301@example.com,Corporate,South,Atlanta,Ga,2023-01-06
+CUST-0302,Sophia Walker,sophia.walker302@example.com,Consumer,East,Philadelphia,Pa,2023-04-18
+CUST-0303,Olivia Sharma,olivia.sharma303@example.com,Consumer,West,Seattle,Wa,2022-01-16
+CUST-0304,Aarav Verma,aarav.verma304@example.com,Consumer,North,Chicago,Il,2022-05-26
+CUST-0305,Isabella Smith,isabella.smith305@example.com,Consumer,West,San Francisco,Ca,2024-03-06
+CUST-0306,Ella Lee,ella.lee306@example.com,Consumer,West,Seattle,Wa,2023-01-14
+CUST-0307,Daniel Patel,daniel.patel307@example.com,Corporate,East,Philadelphia,Pa,2023-07-06
+CUST-0308,James Jones,james.jones308@example.com,Corporate,Central,Columbus,Oh,2022-02-01
+CUST-0309,Ethan Taylor,ethan.taylor309@example.com,Consumer,East,Boston,Ma,2022-11-05
+CUST-0310,James Thomas,not_provided@example.com,Consumer,South,Miami,Fl,2022-03-19
+CUST-0311,Harper Martinez,harper.martinez311@example.com,Corporate,North,Chicago,Il,2022-01-19
+CUST-0312,Alexander Williams,alexander.williams312@example.com,Consumer,South,Miami,Fl,2022-05-22
+CUST-0313,Liam Jones,liam.jones313@example.com,Consumer,Central,Kansas City,Mo,2024-01-25
+CUST-0314,Ethan Lewis,ethan.lewis314@example.com,Corporate,East,Boston,Ma,2024-01-08
+CUST-0315,Harper Wilson,harper.wilson315@example.com,Consumer,North,Chicago,Il,2023-03-24
+CUST-0316,Priya Clark,priya.clark316@example.com,Consumer,East,Philadelphia,Pa,2023-05-22
+CUST-0317,Mia Brown,mia.brown317@example.com,Consumer,South,Miami,Fl,2022-12-23
+CUST-0318,Benjamin Hernandez,benjamin.hernandez318@example.com,Consumer,West,Seattle,Wa,2023-09-21
+CUST-0319,Mason Thomas,mason.thomas319@example.com,Corporate,East,Boston,Ma,2022-06-07
+CUST-0320,Sophia Davis,sophia.davis320@example.com,Consumer,North,Minneapolis,Mn,2022-08-17
+CUST-0321,Kavya Davis,kavya.davis321@example.com,Corporate,South,Miami,Fl,2023-02-05
+CUST-0322,Lucas Williams,lucas.williams322@example.com,Corporate,Central,Kansas City,Mo,2022-03-29
+CUST-0323,Arjun Jones,arjun.jones323@example.com,Consumer,South,Atlanta,Ga,2022-05-05
+CUST-0324,Olivia Patel,olivia.patel324@example.com,Home Office,East,New York,Ny,2022-01-15
+CUST-0325,Liam Wilson,liam.wilson325@example.com,Consumer,West,San Francisco,Ca,2022-07-22
+CUST-0326,Liam Thomas,liam.thomas326@example.com,Home Office,East,Philadelphia,Pa,2024-04-07
+CUST-0327,Sophia Davis,sophia.davis327@example.com,Consumer,West,San Francisco,Ca,2024-04-24
+CUST-0328,Alexander Thomas,alexander.thomas328@example.com,Home Office,West,Seattle,Wa,2022-06-18
+CUST-0329,Emma Johnson,emma.johnson329@example.com,Consumer,West,Denver,Co,2024-06-16
+CUST-0330,Ethan Jones,ethan.jones330@example.com,Corporate,East,New York,Ny,2022-04-26
+CUST-0331,Arjun Moore,arjun.moore331@example.com,Consumer,East,Philadelphia,Pa,2022-03-06
+CUST-0332,Benjamin Davis,benjamin.davis332@example.com,Corporate,West,San Francisco,Ca,2023-10-24
+CUST-0333,Isabella Williams,isabella.williams333@example.com,Consumer,East,New York,Ny,2024-02-07
+CUST-0334,Priya Patel,priya.patel334@example.com,Consumer,West,San Francisco,Ca,2023-09-14
+CUST-0335,Ananya Walker,ananya.walker335@example.com,Consumer,East,Philadelphia,Pa,2022-04-26
+CUST-0336,Rohan Jackson,rohan.jackson336@example.com,Consumer,North,Chicago,Il,2022-02-21
+CUST-0337,Olivia Nair,olivia.nair337@example.com,Corporate,East,Philadelphia,Pa,2023-11-15
+CUST-0338,Isabella Jackson,isabella.jackson338@example.com,Home Office,Central,Columbus,Oh,2023-08-08
+CUST-0339,Noah Taylor,noah.taylor339@example.com,Corporate,Central,Columbus,Oh,2023-08-30
+CUST-0340,Emma Verma,emma.verma340@example.com,Corporate,Central,Dallas,Tx,2023-11-15
+CUST-0341,Noah Martinez,noah.martinez341@example.com,Corporate,South,Austin,Tx,2022-11-26
+CUST-0342,Liam Anderson,liam.anderson342@example.com,Home Office,Central,Columbus,Oh,2023-05-22
+CUST-0343,Sophia Hernandez,sophia.hernandez343@example.com,Corporate,North,Detroit,Mi,2023-01-08
+CUST-0344,Ethan Williams,ethan.williams344@example.com,Corporate,North,Chicago,Il,2022-03-13
+CUST-0345,Mason Lewis,mason.lewis345@example.com,Home Office,South,Austin,Tx,2022-10-09
+CUST-0346,Daniel Johnson,not_provided@example.com,Corporate,South,Miami,Fl,2022-04-05
+CUST-0347,Emma Martinez,emma.martinez347@example.com,Consumer,North,Chicago,Il,2023-02-21
+CUST-0348,Mason Lewis,mason.lewis348@example.com,Consumer,East,Philadelphia,Pa,2023-03-08
+CUST-0349,Alexander Patel,alexander.patel349@example.com,Corporate,South,Austin,Tx,2022-10-16
+CUST-0350,Priya Williams,priya.williams350@example.com,Consumer,West,Denver,Co,2022-04-02
+CUST-0351,Noah Lee,noah.lee351@example.com,Home Office,Central,Kansas City,Mo,2024-03-09
+CUST-0352,Arjun Williams,arjun.williams352@example.com,Home Office,South,Atlanta,Ga,2023-04-18
+CUST-0353,James Verma,james.verma353@example.com,Corporate,East,Philadelphia,Pa,2022-05-04
+CUST-0354,Daniel Williams,daniel.williams354@example.com,Corporate,East,New York,Ny,2022-11-17
+CUST-0355,Rohan Wilson,rohan.wilson355@example.com,Consumer,North,Chicago,Il,2023-06-12
+CUST-0356,James Sharma,not_provided@example.com,Consumer,North,Minneapolis,Mn,2023-04-02
+CUST-0357,Mia Lewis,mia.lewis357@example.com,Consumer,West,Seattle,Wa,2023-05-21
+CUST-0358,James Brown,james.brown358@example.com,Corporate,Central,Kansas City,Mo,2022-01-26
+CUST-0359,Arjun Lee,arjun.lee359@example.com,Home Office,East,Boston,Ma,2022-02-14
+CUST-0360,Kavya Walker,kavya.walker360@example.com,Consumer,North,Minneapolis,Mn,2023-04-06
+CUST-0361,Ethan Lee,ethan.lee361@example.com,Corporate,East,Boston,Ma,2022-04-09
+CUST-0362,Isabella Thomas,isabella.thomas362@example.com,Home Office,East,New York,Ny,2023-05-17
+CUST-0363,Daniel Wilson,daniel.wilson363@example.com,Consumer,South,Austin,Tx,2022-02-12
+CUST-0364,Aarav Lewis,not_provided@example.com,Corporate,Central,Dallas,Tx,2023-09-15
+CUST-0365,Aarav Sharma,not_provided@example.com,Consumer,North,Detroit,Mi,2023-03-01
+CUST-0366,Benjamin Hernandez,benjamin.hernandez366@example.com,Consumer,South,Miami,Fl,2024-05-20
+CUST-0367,Lucas Clark,lucas.clark367@example.com,Corporate,North,Detroit,Mi,2022-09-13
+CUST-0368,Lucas Garcia,lucas.garcia368@example.com,Consumer,West,Denver,Co,2022-07-07
+CUST-0369,Olivia Thomas,olivia.thomas369@example.com,Consumer,West,Denver,Co,2023-01-10
+CUST-0370,Rohan Thomas,rohan.thomas370@example.com,Corporate,East,Boston,Ma,2023-12-30
+CUST-0371,Kavya Moore,kavya.moore371@example.com,Consumer,Central,Kansas City,Mo,2022-03-05
+CUST-0372,Ananya Walker,ananya.walker372@example.com,Consumer,East,Philadelphia,Pa,2022-04-08
+CUST-0373,Chloe Taylor,chloe.taylor373@example.com,Consumer,South,Miami,Fl,2023-10-04
+CUST-0374,Daniel Johnson,daniel.johnson374@example.com,Consumer,South,Atlanta,Ga,2023-02-28
+CUST-0375,Emma Verma,emma.verma375@example.com,Corporate,South,Austin,Tx,2024-04-25
+CUST-0376,Mia Clark,mia.clark376@example.com,Corporate,North,Chicago,Il,2024-05-26
+CUST-0377,Olivia Garcia,olivia.garcia377@example.com,Consumer,Central,Kansas City,Mo,2023-06-23
+CUST-0378,Isabella Anderson,isabella.anderson378@example.com,Home Office,East,Boston,Ma,2023-10-13
+CUST-0379,Priya Garcia,priya.garcia379@example.com,Consumer,South,Miami,Fl,2022-08-24
+CUST-0380,Priya Jones,priya.jones380@example.com,Consumer,North,Chicago,Il,2023-03-28
+CUST-0381,Mason Anderson,mason.anderson381@example.com,Corporate,South,Austin,Tx,2022-01-14
+CUST-0382,Kavya Verma,kavya.verma382@example.com,Consumer,West,San Francisco,Ca,2022-09-07
+CUST-0383,Emma Williams,emma.williams383@example.com,Home Office,South,Austin,Tx,2023-04-11
+CUST-0384,Daniel Verma,daniel.verma384@example.com,Consumer,East,Boston,Ma,2022-09-06
+CUST-0385,Ethan Brown,ethan.brown385@example.com,Consumer,East,Philadelphia,Pa,2024-04-28
+CUST-0386,Olivia Taylor,olivia.taylor386@example.com,Consumer,Central,Kansas City,Mo,2022-02-21
+CUST-0387,Mason Johnson,mason.johnson387@example.com,Corporate,Central,Kansas City,Mo,2024-03-05
+CUST-0388,Mason Lewis,mason.lewis388@example.com,Consumer,East,New York,Ny,2022-09-08
+CUST-0389,Daniel Miller,not_provided@example.com,Corporate,South,Miami,Fl,2022-11-12
+CUST-0390,Isabella Jones,isabella.jones390@example.com,Consumer,South,Atlanta,Ga,2022-02-12
+CUST-0391,Priya Johnson,priya.johnson391@example.com,Corporate,West,San Francisco,Ca,2024-01-04
+CUST-0392,Lucas Clark,lucas.clark392@example.com,Corporate,Central,Kansas City,Mo,2023-10-20
+CUST-0393,Harper Jackson,harper.jackson393@example.com,Home Office,West,Denver,Co,2023-07-02
+CUST-0394,Olivia Clark,olivia.clark394@example.com,Consumer,North,Detroit,Mi,2024-05-27
+CUST-0395,Amelia Verma,amelia.verma395@example.com,Corporate,North,Chicago,Il,2022-07-03
+CUST-0396,Ethan Johnson,ethan.johnson396@example.com,Consumer,West,Seattle,Wa,2023-02-23
+CUST-0397,Isabella Smith,isabella.smith397@example.com,Consumer,South,Austin,Tx,2023-01-18
+CUST-0398,Benjamin Davis,benjamin.davis398@example.com,Corporate,West,Seattle,Wa,2024-01-07
+CUST-0399,Mia Lee,mia.lee399@example.com,Consumer,South,Miami,Fl,2022-11-17
+CUST-0400,Arjun Taylor,arjun.taylor400@example.com,Consumer,South,Austin,Tx,2022-01-21
+CUST-0401,Emma Sharma,not_provided@example.com,Consumer,South,Austin,Tx,2023-04-01
+CUST-0402,Noah Lewis,noah.lewis402@example.com,Corporate,East,Philadelphia,Pa,2022-05-04
+CUST-0403,Amelia Lee,not_provided@example.com,Corporate,West,Denver,Co,2022-04-07
+CUST-0404,Arjun Anderson,arjun.anderson404@example.com,Corporate,West,Seattle,Wa,2023-03-05
+CUST-0405,Benjamin Jackson,benjamin.jackson405@example.com,Corporate,East,New York,Ny,2024-02-15
+CUST-0406,Chloe Verma,chloe.verma406@example.com,Consumer,South,Austin,Tx,2022-09-12
+CUST-0407,Emma Martinez,not_provided@example.com,Consumer,West,Denver,Co,2022-01-15
+CUST-0408,Mia Sharma,mia.sharma408@example.com,Consumer,South,Austin,Tx,2023-07-13
+CUST-0409,Noah Sharma,noah.sharma409@example.com,Consumer,North,Detroit,Mi,2024-01-05
+CUST-0410,Lucas Nair,lucas.nair410@example.com,Home Office,Central,Dallas,Tx,2024-02-04
+CUST-0411,Alexander Wilson,alexander.wilson411@example.com,Consumer,West,San Francisco,Ca,2024-02-24
+CUST-0412,Emma Verma,emma.verma412@example.com,Home Office,West,San Francisco,Ca,2024-01-02
+CUST-0413,Ananya Davis,ananya.davis413@example.com,Corporate,North,Chicago,Il,2024-04-08
+CUST-0414,Ananya Patel,ananya.patel414@example.com,Corporate,South,Austin,Tx,2023-05-20
+CUST-0415,James Sharma,james.sharma415@example.com,Consumer,West,Seattle,Wa,2023-02-08
+CUST-0416,Mason Garcia,mason.garcia416@example.com,Home Office,West,Denver,Co,2022-06-10
+CUST-0417,Chloe Lewis,chloe.lewis417@example.com,Consumer,West,Denver,Co,2022-02-11
+CUST-0418,Daniel Johnson,daniel.johnson418@example.com,Consumer,West,Denver,Co,2022-09-04
+CUST-0419,Ananya Johnson,ananya.johnson419@example.com,Consumer,Central,Kansas City,Mo,2023-06-05
+CUST-0420,Priya Wilson,priya.wilson420@example.com,Consumer,East,New York,Ny,2023-06-08
+CUST-0421,Kavya Walker,kavya.walker421@example.com,Consumer,East,Boston,Ma,2024-01-27
+CUST-0422,Sophia Anderson,sophia.anderson422@example.com,Home Office,West,San Francisco,Ca,2022-11-18
+CUST-0423,Olivia Wilson,not_provided@example.com,Consumer,South,Austin,Tx,2022-06-20
+CUST-0424,Alexander Garcia,alexander.garcia424@example.com,Consumer,West,Denver,Co,2022-07-19
+CUST-0425,Daniel Hernandez,daniel.hernandez425@example.com,Corporate,West,Denver,Co,2022-06-12
+CUST-0426,Mason Verma,mason.verma426@example.com,Consumer,South,Austin,Tx,2024-01-10
+CUST-0427,Mason Jones,mason.jones427@example.com,Corporate,South,Atlanta,Ga,2023-02-01
+CUST-0428,Alexander Garcia,alexander.garcia428@example.com,Corporate,Central,Dallas,Tx,2022-12-22
+CUST-0429,Chloe Jones,chloe.jones429@example.com,Home Office,West,Denver,Co,2024-03-05
+CUST-0430,Noah Martinez,noah.martinez430@example.com,Consumer,West,Seattle,Wa,2023-06-01
+CUST-0431,Kavya Lewis,kavya.lewis431@example.com,Corporate,South,Atlanta,Ga,2022-05-18
+CUST-0432,Priya Williams,priya.williams432@example.com,Corporate,South,Austin,Tx,2023-06-16
+CUST-0433,Sophia Clark,sophia.clark433@example.com,Corporate,West,San Francisco,Ca,2022-02-15
+CUST-0434,Harper Miller,harper.miller434@example.com,Corporate,West,San Francisco,Ca,2022-08-30
+CUST-0435,Isabella Davis,isabella.davis435@example.com,Consumer,East,Philadelphia,Pa,2022-02-06
+CUST-0436,Arjun Johnson,arjun.johnson436@example.com,Consumer,East,New York,Ny,2023-04-04
+CUST-0437,Amelia Sharma,not_provided@example.com,Consumer,North,Minneapolis,Mn,2023-01-19
+CUST-0438,Ethan Garcia,not_provided@example.com,Corporate,East,Boston,Ma,2023-03-03
+CUST-0439,Chloe Jones,chloe.jones439@example.com,Consumer,East,Philadelphia,Pa,2022-05-28
+CUST-0440,Chloe Williams,chloe.williams440@example.com,Consumer,West,San Francisco,Ca,2024-06-15
+CUST-0441,Noah Thomas,noah.thomas441@example.com,Corporate,West,San Francisco,Ca,2022-11-09
+CUST-0442,Mia Brown,mia.brown442@example.com,Corporate,North,Minneapolis,Mn,2023-10-14
+CUST-0443,Kavya Smith,kavya.smith443@example.com,Corporate,West,San Francisco,Ca,2024-02-02
+CUST-0444,Liam Thomas,liam.thomas444@example.com,Consumer,South,Miami,Fl,2023-09-22
+CUST-0445,Noah Walker,noah.walker445@example.com,Consumer,South,Miami,Fl,2022-10-04
+CUST-0446,Aarav Walker,not_provided@example.com,Home Office,East,Boston,Ma,2022-08-19
+CUST-0447,Amelia Lee,amelia.lee447@example.com,Corporate,East,Boston,Ma,2023-07-26
+CUST-0448,Benjamin Garcia,benjamin.garcia448@example.com,Corporate,North,Detroit,Mi,2022-06-26
+CUST-0449,Rohan Sharma,rohan.sharma449@example.com,Home Office,East,Boston,Ma,2024-04-14
+CUST-0450,Ethan Garcia,ethan.garcia450@example.com,Corporate,East,Boston,Ma,2024-01-04
+CUST-0451,Kavya Patel,kavya.patel451@example.com,Home Office,East,Boston,Ma,2024-03-18
+CUST-0452,Ethan Lewis,ethan.lewis452@example.com,Consumer,North,Detroit,Mi,2024-03-29
+CUST-0453,Arjun Jackson,arjun.jackson453@example.com,Consumer,East,Boston,Ma,2022-06-07
+CUST-0454,Daniel Thomas,daniel.thomas454@example.com,Corporate,North,Chicago,Il,2022-04-24
+CUST-0455,Benjamin Jackson,benjamin.jackson455@example.com,Corporate,South,Austin,Tx,2023-02-04
+CUST-0456,Alexander Taylor,not_provided@example.com,Corporate,North,Detroit,Mi,2022-07-01
+CUST-0457,Sophia Patel,not_provided@example.com,Home Office,Central,Kansas City,Mo,2023-09-03
+CUST-0458,Priya Taylor,priya.taylor458@example.com,Corporate,East,New York,Ny,2022-07-30
+CUST-0459,Ella Patel,ella.patel459@example.com,Consumer,West,Seattle,Wa,2023-03-20
+CUST-0460,Kavya Moore,kavya.moore460@example.com,Home Office,East,Philadelphia,Pa,2023-08-17
+CUST-0461,Aarav Jones,aarav.jones461@example.com,Corporate,Central,Dallas,Tx,2022-03-17
+CUST-0462,Emma Walker,emma.walker462@example.com,Consumer,East,Philadelphia,Pa,2022-10-16
+CUST-0463,Emma Nair,emma.nair463@example.com,Corporate,East,New York,Ny,2022-08-26
+CUST-0464,Arjun Lee,not_provided@example.com,Corporate,West,Denver,Co,2023-12-20
+CUST-0465,Mason Clark,mason.clark465@example.com,Consumer,West,San Francisco,Ca,2023-08-06
+CUST-0466,Priya Jones,priya.jones466@example.com,Consumer,North,Detroit,Mi,2023-04-05
+CUST-0467,Ananya Johnson,ananya.johnson467@example.com,Consumer,North,Chicago,Il,2024-05-15
+CUST-0468,Sophia Davis,not_provided@example.com,Consumer,South,Austin,Tx,2022-09-24
+CUST-0469,James Davis,james.davis469@example.com,Corporate,East,Boston,Ma,2023-10-23
+CUST-0470,Aarav Taylor,aarav.taylor470@example.com,Consumer,North,Detroit,Mi,2023-06-10
+CUST-0471,Rohan Johnson,rohan.johnson471@example.com,Corporate,East,New York,Ny,2024-06-18
+CUST-0472,Ella Smith,ella.smith472@example.com,Consumer,West,Seattle,Wa,2023-04-28
+CUST-0473,Isabella Lee,isabella.lee473@example.com,Corporate,West,San Francisco,Ca,2022-06-10
+CUST-0474,Liam Sharma,liam.sharma474@example.com,Consumer,South,Austin,Tx,2022-11-18
+CUST-0475,Benjamin Hernandez,benjamin.hernandez475@example.com,Consumer,North,Chicago,Il,2023-12-16
+CUST-0476,Isabella Walker,isabella.walker476@example.com,Consumer,North,Minneapolis,Mn,2022-04-13
+CUST-0477,Ella Moore,ella.moore477@example.com,Corporate,Central,Columbus,Oh,2022-01-28
+CUST-0478,Ananya Wilson,ananya.wilson478@example.com,Corporate,West,Denver,Co,2023-03-10
+CUST-0479,Noah Sharma,noah.sharma479@example.com,Consumer,East,Philadelphia,Pa,2022-05-10
+CUST-0480,Mason Hernandez,mason.hernandez480@example.com,Corporate,West,San Francisco,Ca,2022-01-02
