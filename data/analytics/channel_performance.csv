@@ -1,0 +1,5 @@
+sales_channel,revenue,cost,profit,units_sold,orders,transactions,avg_discount_pct,avg_order_value,profit_margin_pct,revenue_share_pct
+Online,1999147.61,1453074.01,546073.6,5497,2307,2325,4.94,866.56,27.32,45.19
+Direct Sales,1157658.87,833739.18,323919.69,3231,1290,1295,4.9,897.41,27.98,26.17
+Partner,648750.52,466574.46,182176.06,1931,811,813,5.03,799.94,28.08,14.66
+Retail Store,618555.72,445947.25,172608.47,1778,766,767,4.9,807.51,27.91,13.98

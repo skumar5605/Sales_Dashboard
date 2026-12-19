@@ -1,0 +1,5 @@
+category,revenue,cost,profit,units_sold,orders,transactions,avg_discount_pct,avg_order_value,profit_margin_pct,revenue_share_pct
+Technology,2647151.55,1941310.57,705840.98,6118,2517,2533,4.84,1051.71,26.66,59.83
+Furniture,1474940.73,1050562.05,424378.68,3435,1468,1474,4.86,1004.73,28.77,33.34
+Office Supplies,172245.67,111534.83,60710.84,2267,933,935,5.3,184.61,35.25,3.89
+Networking,129774.77,95927.45,33847.32,617,258,258,5.02,503.0,26.08,2.93

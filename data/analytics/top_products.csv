@@ -1,0 +1,31 @@
+product_id,product_name,category,sub_category,revenue,cost,profit,units_sold,orders,transactions,avg_discount_pct,avg_order_value,profit_margin_pct,revenue_share_pct
+PROD-001,"Apex Pro Laptop 15""",Technology,Laptops,770290.78,579886.0,190404.78,620,272,272,4.01,2831.95,24.72,17.41
+PROD-002,"Apex Ultrabook Air 13""",Technology,Laptops,591596.57,464994.54,126602.03,629,274,274,5.18,2159.11,21.4,13.37
+PROD-014,Lumina Walnut Conference Table,Furniture,Tables,553326.31,412332.5,140993.81,505,219,219,4.57,2526.6,25.48,12.51
+PROD-004,"Quantum Curved 34"" Monitor",Technology,Monitors,447114.77,331759.4,115355.37,698,273,274,4.89,1637.78,25.8,10.11
+PROD-003,"Quantum 27"" 4K Monitor",Technology,Monitors,275689.76,200137.26,75552.5,646,276,276,4.98,998.88,27.4,6.23
+PROD-013,Lumina Electric Standing Desk,Furniture,Desks,269957.33,190650.24,79307.09,432,171,171,3.89,1578.7,29.38,6.1
+PROD-011,Ergomax Executive Mesh Chair,Furniture,Chairs,229394.02,157335.75,72058.27,495,220,220,4.77,1042.7,31.41,5.19
+PROD-007,Pulse Noise-Canceling Headset,Technology,Audio,136388.5,88614.12,47774.38,574,246,246,4.63,554.42,35.03,3.08
+PROD-015,Oakcraft 5-Tier Bookcase,Furniture,Bookcases,134505.36,93587.34,40918.02,431,187,187,5.05,719.28,30.42,3.04
+PROD-012,Ergomax Task Swivel Chair,Furniture,Chairs,111297.86,79632.18,31665.68,426,185,185,5.65,601.61,28.45,2.52
+PROD-008,Pulse Conference Speakerphone,Technology,Audio,109341.28,72721.0,36620.28,601,227,227,4.07,481.68,33.49,2.47
+PROD-016,Oakcraft Modular Filing Cabinet,Furniture,Storage,108252.64,73265.92,34986.72,442,175,175,5.54,618.59,32.32,2.45
+PROD-010,Clouddrive 2Tb Portable Ssd,Technology,Storage,103372.19,71974.32,31397.87,548,214,214,5.28,483.05,30.37,2.34
+PROD-009,Volt Usb-C Docking Station,Technology,Accessories,89267.36,56986.8,32280.56,562,228,228,5.37,391.52,36.16,2.02
+PROD-005,Nova Wireless Mechanical Keyboard,Technology,Accessories,79709.61,48558.18,31151.43,649,265,265,4.91,300.79,39.08,1.8
+PROD-027,Cloudrouter Wi-Fi 6E Mesh Kit,Networking,Routers,66486.83,50053.58,16433.25,202,81,81,5.56,820.83,24.72,1.5
+PROD-023,Securebind Heavy Duty Shredder,Office Supplies,Machines,47401.23,33307.71,14093.52,227,114,114,4.87,415.8,29.73,1.07
+PROD-006,Nova Precision Ergonomic Mouse,Technology,Accessories,44380.73,25678.95,18701.78,591,257,257,5.1,172.69,42.14,1.0
+PROD-021,Inkflow Laser Toner Cartridge,Office Supplies,Supplies,38674.6,24086.75,14587.85,355,144,144,5.8,268.57,37.72,0.87
+PROD-028,Cloudrouter 16-Port Gigabit Switch,Networking,Switches,36413.98,26387.67,10026.31,167,68,68,4.78,535.5,27.53,0.82
+PROD-024,Securebind Thermal Laminator,Office Supplies,Machines,35529.06,23942.75,11586.31,265,101,101,4.21,351.77,32.61,0.8
+PROD-018,Acoustic Felt Desk Divider,Furniture,Accessories,34868.0,20379.6,14488.4,306,145,145,4.0,240.47,41.55,0.79
+PROD-017,Studioled Architect Desk Lamp,Furniture,Lighting,33339.21,23378.52,9960.69,398,171,172,5.29,194.97,29.88,0.75
+PROD-019,Brightpage Premium Copy Paper (Case),Office Supplies,Paper,20544.86,13176.0,7368.86,450,168,168,5.74,122.29,35.87,0.46
+PROD-029,Safepower 1500Va Ups Battery,Networking,Power Backup,20497.89,15690.0,4807.89,100,46,46,5.54,445.61,23.46,0.46
+PROD-025,Deskmate Bamboo Organizer Set,Office Supplies,Binders & Org,9142.77,5724.18,3418.59,231,93,93,5.27,98.31,37.39,0.21
+PROD-020,Brightpage Recycled Notebooks (12-Pk),Office Supplies,Paper,8424.26,4625.92,3798.34,278,123,123,5.73,68.49,45.09,0.19
+PROD-022,Inkflow Gel Pens (24-Pack),Office Supplies,Art & Writing,6406.87,3237.12,3169.75,281,114,115,4.96,56.2,49.47,0.14
+PROD-030,Safepower Surge Strip Pro,Networking,Power Backup,6376.07,3796.2,2579.87,148,63,63,4.21,101.21,40.46,0.14
+PROD-026,Deskmate Heavy-Duty Binders (6-Pk),Office Supplies,Binders & Org,6122.02,3434.4,2687.62,180,77,77,5.39,79.51,43.9,0.14
